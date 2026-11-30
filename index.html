@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vemula Sravya | Portfolio</title>
+<meta name="description" content="Portfolio of Vemula Sravya, MCA graduate interested in data analytics and Generative AI.">
+<style>
+:root{--navy:#14213d;--accent:#0f766e;--bg:#f6f7f9;--card:#fff;--text:#253041;--muted:#5d6879;--line:#e2e6ec}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+nav{position:sticky;top:0;background:var(--navy);padding:12px 16px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;z-index:1}
+nav a{color:#fff;text-decoration:none;font-size:.92rem}
+nav a:hover{text-decoration:underline}
+header{background:var(--navy);color:#fff;text-align:center;padding:56px 16px 64px}
+header h1{font-size:2.4rem}
+header p{color:#cbd5e1;margin-top:6px}
+.btn{display:inline-block;margin:22px 6px 0;padding:10px 22px;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+main{max-width:1250px;margin:auto;padding:55px 25px}
+section{padding-top:48px;scroll-margin-top:50px}
+h2{color:var(--navy);font-size:1.45rem;border-bottom:3px solid var(--accent);display:inline-block;margin-bottom:18px;padding-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+.card h3{color:var(--navy);font-size:1.05rem}
+.meta{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+ul{padding-left:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.grid .card{margin:0}
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+@media(max-width: 700px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 500px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#e6f2f1;color:#0b5750;padding:5px 12px;border-radius:20px;font-size:.9rem}
+.swot{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:600px){.swot{grid-template-columns:1fr}}
+#swot {
+    max-width: 1250px;
+    margin: auto;
+}
+
+#swot .card {
+    padding: 18px;
+}
+.s{border-top:4px solid #15803d}.w{border-top:4px solid #b45309}.o{border-top:4px solid #1d4ed8}.t{border-top:4px solid #b91c1c}
+footer{background:var(--navy);color:#fff;text-align:center;padding:30px 16px;margin-top:56px}
+footer a{color:#99f6e4}
+
+
+/* creative theme */
+:root{--navy:#1e1b4b;--accent:#7c3aed;--bg:#f7f5ff}
+nav{background:rgba(30,27,75,.96)}
+header{background:linear-gradient(-45deg,#1e1b4b,#6d28d9,#be185d,#0f766e);background-size:300% 300%;animation:flow 14s ease infinite;padding:60px 16px 90px;clip-path:ellipse(150% 100% at 50% 0)}
+@keyframes flow{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.avatar{width:112px;height:112px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;font-size:2.4rem;font-weight:700;background:rgba(255,255,255,.15);border:3px solid #fff;box-shadow:0 0 0 8px rgba(255,255,255,.15)}
+header h1{font-size:clamp(2rem,8vw,3.2rem)}
+header p{color:#fff}
+.btn{background:#fff;color:#4c1d95;border-radius:30px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+h2{border:0;display:block;text-align:center;font-size:1.7rem}
+h2::after{content:"";display:block;width:64px;height:5px;border-radius:5px;margin:6px auto 0;background:linear-gradient(90deg,#7c3aed,#db2777)}
+.card{border-radius:16px;box-shadow:0 6px 18px rgba(76,29,149,.08);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 28px rgba(76,29,149,.18)}
+.tags{justify-content:center}
+.tags span{background:linear-gradient(90deg,#6d28d9,#be185d);color:#fff;padding:8px 18px}
+.timeline{border-left:3px solid #c4b5fd;margin-left:8px;padding-left:24px}
+.timeline .card{position:relative}
+.timeline .card::before{content:"";position:absolute;left:-34px;top:24px;width:13px;height:13px;border-radius:50%;background:#db2777;border:3px solid var(--bg)}
+.s{background:#ecfdf5}.w{background:#fff7ed}.o{background:#eff6ff}.t{background:#fef2f2}
+.icon{font-size:2rem;display:block;margin-bottom:6px}
+footer{background:linear-gradient(90deg,#1e1b4b,#6d28d9)}
+@media(prefers-reduced-motion:reduce){header{animation:none}.card,.btn{transition:none}html{scroll-behavior:auto}}
+.qa{margin-top:28px}.qa>h3{color:var(--navy);margin-bottom:12px}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(90deg,#6d28d9,#be185d);color:#fff;font-size:1.3rem;font-weight:700}
+.qa details[open] summary::after{content:"−"}
+.qa details p{margin-top:10px}
+.qa .card:hover{transform:none}
+.qa details{padding:14px 0;border-top:1px solid var(--line)}.qa details:last-child{padding-bottom:0}.qa.card:hover{transform:none}
+@media print{nav,.btn{display:none}.card{break-inside:avoid}}
+.strength-qa {
+    margin-top: 15px;
+}
+
+.strength-qa details {
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+}
+
+.strength-qa summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.strength-qa summary::-webkit-details-marker {
+    display: none;
+}
+
+.strength-qa summary::after {
+    content: "+";
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+align-items: center;
+justify-content: center;
+    background: linear-gradient(90deg,#6d28d9,#be185d);
+    color: white;
+    font-size: 18px;
+font-weight: 600;
+line-height: 1;
+}
+
+.strength-qa details[open] summary::after {
+    content: "−";
+}
+
+.strength-qa details p {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#interests">Interests</a>
+<a href="#skills">Skills</a>
+<a href="#swot">SWOT</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<header>
+<div class="avatar" aria-hidden="true">VS</div>
+<h1>Vemula Sravya</h1>
+<p>MCA Graduate · Data Analytics &amp; Generative AI · Hyderabad</p>
+<a class="btn" href="mailto:sravya.vemula03@gmail.com">Email Me</a>
+<a class="btn" href="https://linkedin.com/in/vemula-sravya-b56020275" target="_blank" rel="noopener">LinkedIn</a>
+</header>
+<main>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card"><p>I am an MCA graduate from Hyderabad with a background in Mathematics, Electronics and Computer Science. I work with SQL, Excel, Power BI and Python, and I am keen to apply Generative AI tools to data problems. My quality inspection experience in the defence and aerospace-electrical sectors taught me accuracy, documentation and compliance. I am looking for an entry-level role where I can contribute and keep learning.</p></div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="timeline">
+<div class="card"><h3>Master of Computer Applications (MCA)</h3><div class="meta">Annamacharya Institute of Technology &amp; Science · 2024–2026</div><p>CGPA: 8.5</p></div>
+<div class="card"><h3>B.Sc. Mathematics, Electronics &amp; Computer Science</h3><div class="meta">St. Ann's Degree College of Women · 2021–2024</div><p>CGPA: 8.74</p></div>
+<div class="card"><h3>Intermediate (MPC)</h3><div class="meta">Narayana Junior College · 2019–2021</div><p>CGPA: 9.2</p></div>
+</div>
+</section>
+
+
+<section id="experience">
+<h2>Work Experience</h2>
+<div class="timeline">
+<div class="card"><h3>Quality Inspector</h3><div class="meta">Safran Electrical and Power India Pvt Ltd · May 2026 – Jul 2026</div><ul><li>Verified wire harness measurements</li><li>Tracked defect trends</li><li>Maintained quality and compliance records</li></ul></div>
+<div class="card"><h3>Quality Inspector</h3><div class="meta">Zen Technologies Ltd · May 2024 – May 2026</div><ul><li>Inspected and tested defence electronic systems</li><li>Performed system integration checks</li><li>Prepared MIS-style compliance reports</li></ul></div>
+</div>
+</section>
+
+
+<section id="interests">
+<h2>Career Interests</h2>
+<div class="tags"><span>Data Analytics</span><span>Generative AI</span><span>Business Intelligence</span><span>Software &amp; IT Roles</span></div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Certifications</h2>
+<div class="tags" style="margin-bottom:16px"><span>SQL</span><span>Excel</span><span>Power BI</span><span>Python</span><span>Gen AI Tools</span></div>
+<div class="card"><ul>
+<li>Deloitte Australia Data Analytics Job Simulation</li>
+<li>OpenAI Academy: AI Foundations (2026)</li>
+<li>TCS iON Career Edge: Young Professional</li>
+<li>upGrad: Time and Productivity Management Techniques</li>
+</ul></div>
+</section>
+
+<!-- SWOT Analysis -->
+<section id="swot">
+    <h2>SWOT Analysis</h2>
+
+    <div class="grid swot">
+
+        <!-- Strengths -->
+        <div class="card s">
+            <span class="icon" aria-hidden="true">💪</span>
+            <h3>Strengths</h3>
+
+            <div class="strength-qa">
+            
+
+                <details>
+                    <summary><b>What are you good at naturally?</b></summary>
+                    <p>
+                        I pay close attention to detail and am comfortable
+                        working with numbers and data.
+                    </p>
+                </details>
+
+                <details>
+                    <summary><b>What skills have you worked to develop?</b></summary>
+                    <p>
+                        I have been developing my skills in SQL, Excel,
+                        Power BI and Python, along with quality inspection
+                        and compliance documentation.
+                    </p>
+                </details>
+
+                <details>
+                    <summary><b>What are your talents or natural born gifts?</b></summary>
+                    <p>
+                        I enjoy creating posts and posters using Canva
+                        and exploring creative ideas with AI tools.
+                    </p>
+                </details>
+
+                <details>
+                    <summary><b>How strong is your network of connections?</b></summary>
+                    <p>
+                        I am growing my professional network through
+                        LinkedIn, college contacts and former colleagues.
+                    </p>
+                </details>
+
+                <details>
+                    <summary><b>What do other people see as your strength?</b></summary>
+                    <p>
+                        People often appreciate my hard work, patience
+                        and the way I treat everyone with kindness and respect.
+                    </p>
+                </details>
+
+                <details>
+                    <summary><b>What values and ethics set you apart from your peers?</b></summary>
+                    <p>
+                        I value accuracy, honesty and responsibility.
+                        I believe in following quality standards and
+                        continuously improving my knowledge.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+       
+<!-- Weaknesses -->
+<div class="card w">
+    <span class="icon" aria-hidden="true">🎯</span>
+    <h3>Weaknesses</h3>
+
+    <div class="strength-qa">
+
+        <details>
+            <summary><b>What are your negative work habits and traits?</b></summary>
+            <p>Sometimes I spend extra time checking my work because I want everything to be accurate.</p>
+        </details>
+
+        <details>
+            <summary><b>Does any part of your education or training need improvement?</b></summary>
+            <p>I need to improve my practical knowledge of advanced SQL, Python and industry tools.</p>
+        </details>
+
+        <details>
+            <summary><b>What would other people see as your weakness?</b></summary>
+            <p>Others may feel that I am sometimes quiet in new environments.</p>
+        </details>
+
+        <details>
+            <summary><b>Where can you improve?</b></summary>
+            <p>I can improve my communication, confidence and technical problem-solving skills.</p>
+        </details>
+
+        <details>
+            <summary><b>What are you afraid to do or more likely to avoid?</b></summary>
+            <p>I sometimes hesitate to take on unfamiliar tasks, but I am learning to step out of my comfort zone.</p>
+        </details>
+
+    </div>
+</div>
+
+       
+<!-- Opportunities -->
+<div class="card o">
+    <span class="icon" aria-hidden="true">🚀</span>
+    <h3>Opportunities</h3>
+
+    <div class="strength-qa">
+
+        <details>
+            <summary><b>What is the state of the economy?</b></summary>
+            <p>Growing digital adoption and technology investments are creating opportunities in IT, data and AI-related roles.</p>
+        </details>
+
+        <details>
+            <summary><b>Is there new technology in your industry?</b></summary>
+            <p>Yes, Artificial Intelligence, automation, cloud computing and data analytics are creating new opportunities.</p>
+        </details>
+
+        <details>
+            <summary><b>Is there a new demand for a skill or trait that you possess?</b></summary>
+            <p>Attention to detail, analytical thinking and quality checking are useful skills in data and technology roles.</p>
+        </details>
+
+        <details>
+            <summary><b>Is there a need in your company or industry that no one is filling?</b></summary>
+            <p>There is a need for people who can combine technical knowledge with data accuracy and quality assurance.</p>
+        </details>
+
+        <details>
+            <summary><b>Is your industry growing?</b></summary>
+            <p>Yes, the IT, AI and data analytics sectors continue to create new career opportunities.</p>
+        </details>
+
+        <details>
+            <summary><b>Are there networking events, educational classes or conferences?</b></summary>
+            <p>Yes, online courses, webinars, workshops and professional communities help me learn and connect with others.</p>
+        </details>
+
+        <details>
+            <summary><b>Do your strengths open up new opportunities?</b></summary>
+            <p>Yes, my attention to detail, patience and willingness to learn can help me explore different career opportunities.</p>
+        </details>
+
+        <details>
+            <summary><b>Could eliminating weaknesses create opportunities?</b></summary>
+            <p>Yes, improving my communication, confidence and technical skills can help me qualify for better opportunities.</p>
+        </details>
+
+    </div>
+</div>
+
+        
+<!-- Threats -->
+<div class="card t">
+    <span class="icon" aria-hidden="true">⚡</span>
+    <h3>Threats</h3>
+
+    <div class="strength-qa">
+
+        <details>
+            <summary><b>Do your weaknesses inhibit your ability to rise in your company or in life?</b></summary>
+            <p>Limited practical experience and confidence in some technical areas may slow my progress, but I am working to improve them.</p>
+        </details>
+
+        <details>
+            <summary><b>Is your industry contracting or changing direction?</b></summary>
+            <p>Technology is changing rapidly, and traditional roles are adapting to AI, automation and new digital tools.</p>
+        </details>
+
+        <details>
+            <summary><b>Is there strong competition for the type of jobs for which you are best suited?</b></summary>
+            <p>Yes, entry-level IT and data analytics jobs are competitive, especially for freshers.</p>
+        </details>
+
+        <details>
+            <summary><b>What is the biggest external danger to your goal?</b></summary>
+            <p>High competition and rapidly changing technical requirements may make it harder to secure a suitable job.</p>
+        </details>
+
+        <details>
+            <summary><b>Are there any new professional standards you cannot meet?</b></summary>
+            <p>Some roles require practical experience and advanced technical knowledge that I am still developing.</p>
+        </details>
+
+        <details>
+            <summary><b>Are there any new technology, education or certification requirements that will impede your progress?</b></summary>
+            <p>Some employers expect knowledge of advanced tools, certifications and emerging technologies, so continuous learning is important.</p>
+        </details>
+
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects-grid">
+<div class="card"><span class="icon" aria-hidden="true">📊</span><h3>Power BI Sales Dashboard</h3><p>Interactive dashboard with KPIs, category, year and region charts, and button slicers.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">📈</span><h3>Product Sales Data Analysis</h3><p>Analysis of profit by product.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🤖</span><h3>Gen AI Data Trend Analysis</h3><p>Used a Generative AI tool to analyse a dataset and summarise trends.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">☁️</span><h3>Secure Cloud Storage</h3><p>Cloud storage with no duplicate files and personalised access.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🔋</span><h3>Wireless Mobile Charger</h3><p>Electronics project applying circuit fundamentals.</p></div>
+<div class="card"><span class="icon" aria-hidden="true">🔔</span><h3>Touch Alarm Circuit</h3><p>Touch-triggered alarm built with the IC555 timer.</p></div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<p><strong>Let's connect</strong></p>
+<p><a href="mailto:sravya.vemula03@gmail.com">sravya.vemula03@gmail.com</a> · <a href="https://linkedin.com/in/vemula-sravya-b56020275" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+</body>
+</html>
